@@ -81,7 +81,7 @@ footer small { color: var(--soft); }
   .hero-copy { padding: .4rem 0 0; }
   h1 { font-size: clamp(3.15rem,12.9vw,5.15rem); margin: .95rem 0; }
   .lede { margin-bottom: 1.15rem; }
-  .hero-photo { aspect-ratio: 1.7; min-height: 0; height: auto; }
+  .hero-photo { aspect-ratio: 1.15; min-height: 0; height: auto; }
   .section { padding-block: 3.1rem; }
   .offers, .about, .contact, .practice-inner { gap: 1.75rem; }
   .about h2, .contact h2 { max-width: 17ch; }
